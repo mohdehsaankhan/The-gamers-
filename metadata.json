@@ -1,0 +1,6 @@
+{
+  "name": "Gamers Admin",
+  "description": "Comprehensive admin panel for The Gamers Free Fire tournament app. Manage users, tournaments, matches, payments, prize distribution, anti-cheat monitoring, and detailed performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
